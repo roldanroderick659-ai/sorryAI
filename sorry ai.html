@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+    <meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width
+Initial-scale=1.0">
+
+<title>sorry ai</title>
+
+<style>
+
+
+    h1{
+    color: pink;
+    -webkit-text-stroke: 1px rgb(228, 108, 180);
+}
+    
+    body {
+        display: flex;
+        justify-self: center;
+        position: relative;
+    }
+    .login-container {
+        background-color: antiquewhite;
+        padding: 40px;
+        width: 350px;
+       border-radius: 15px;
+       height: 250px;
+       box-shadow: 0 0 15px rgba(0,0,0,0.3);
+       align-content: center;
+
+    }
+
+    .button {
+        width: 500px;
+        position: fixed;
+        bottom:240px;
+        left: 590px;
+        border-radius: 100px;
+        padding: 12px 30px;
+        border: none;
+        
+    }
+
+    .content{
+       width: 100px;
+ height: 20px;
+ border: 2px solid black;
+ margin: 50px auto;
+ text-align: center;
+ border-radius: 50px;
+ background-color: rgb(222, 132, 220);
+ position: relative;
+ transition: 0.3s;
+ top: 220px;
+ right: 300px;  
+    }
+
+    .container{
+    width: 100px;
+    height: 20px;
+    margin: 50px auto;
+    text-align: center;
+    border-radius: 50px;
+    position: relative;
+    transition: 0.3s;
+    top: 118px;
+    right: 430px;
+
+    }
+
+    .box{
+    width: 100px;
+    height: 20px;
+     background-color: rgb(220, 134, 216);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    text-decoration: none;
+    border-radius: 10px;
+     border: 2px solid black;
+}
+
+
+</style>
+
+<body bgcolor="pink">
+    <div class="login-container">
+        <center><img src="E:\docu\kitty.jpg" height="120" width="130" align="center">
+   <font color="pink"><h1>Will you forgive me?</h1></center> </div></font> 
+
+   <div class="container" id="container">
+   <a href="No.html" id="box" class="box">No</a>
+   </div>
+
+   <div class="content">
+
+   <a href="Yes.html">Yes</a>
+
+   </div>
+
+   <a href="click.html"></a>
+</body>
+<script>const box = document.getElementById("box");
+const container = document.getElementById("container");
+
+box.addEventListener("click", function(e){
+    e.preventDefault();
+
+    let boxWidth = 120;
+    let boxHeight = 80;
+
+    let maxX = container.clientWidth - boxWidth;
+    let maxY = container.clientHeight - boxHeight;
+
+    let randomX = Math.floor(Math.random() * maxX);
+    let randomY = Math.floor(Math.random() * maxY);
+
+    this.style.left = randomX + "px";
+    this.style.top = randomY + "px";
+});
+</script>
+
+
+
+</html>
